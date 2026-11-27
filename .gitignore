@@ -1,0 +1,12 @@
+# Compilation
+out/
+*.class
+
+# IntelliJ (fichiers personnels)
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+
+# Système
+.DS_Store
+Thumbs.db
